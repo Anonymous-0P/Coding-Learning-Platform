@@ -1,0 +1,65 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: 0.3s all;
+}
+
+.navbar.light {
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+}
+
+.navbar.dark {
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+}
+
+.navbar button {
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  background: #ff9800;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background: #e68900;
+}
+
+/* Home cards */
+.home-links {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.home-card {
+  padding: 2rem;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: #00bcd4;
+  transition: 0.3s;
+}
+
+.home-card:hover {
+  background: #0097a7;
+}
+
+.app.dark-mode .home-card {
+  background: #ff9800;
+}
+
+.app.dark-mode .home-card:hover {
+  background: #e68900;
+}
